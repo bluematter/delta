@@ -70,11 +70,23 @@ export function Present({ slides, theme, start, onExit }: Props) {
       }}
     >
       <div className="present-frame">
-        <SlideView slide={slide} theme={theme} />
+        <SlideView key={slide.id} slide={slide} theme={theme} number={index + 1} />
       </div>
+      <div className="present-progress" style={{ width: `${((index + 1) / slides.length) * 100}%` }} />
       {showNotes && slide.notes && <div className="present-notes">{slide.notes}</div>}
       <div className="present-hud">
-        {index + 1} / {slides.length} &middot; arrows to move &middot; N notes &middot; Esc to exit
+        <span>
+          {index + 1} / {slides.length}
+        </span>
+        <span>
+          <span className="kbd">&larr;</span> <span className="kbd">&rarr;</span>
+        </span>
+        <span>
+          <span className="kbd">N</span> notes
+        </span>
+        <span>
+          <span className="kbd">Esc</span> exit
+        </span>
       </div>
     </div>
   );

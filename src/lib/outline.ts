@@ -37,7 +37,9 @@ Rules:
 - Pick the layout that fits each slide's content:
   "section" for a divider between parts (title and subtitle only),
   "bullets" for 3 to 5 points,
+  "cards" for 3 or 4 parallel ideas, each bullet written as "Short label: one line of detail",
   "image-right" or "image-left" for a point that benefits from a picture (2 to 4 bullets),
+  "image-full" for one bold statement over a full-bleed picture (title and subtitle, no bullets),
   "quote" for one strong line (put the line in title, the source in subtitle),
   "stat" for one number that matters (number in title, what it means in subtitle, 1 to 3 bullets of context).
 - Vary layouts across the deck. Avoid more than two "bullets" slides in a row.

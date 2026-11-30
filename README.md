@@ -17,7 +17,9 @@ Delta has no analytics and no telemetry. The only tracking is the UTM tag on Wir
 ## What it does
 
 - Writes a structured outline from a topic or pasted notes: titles, bullets, speaker notes, a layout per slide and an image prompt
-- 4 themes, 7 layouts (title, section, bullets, image left, image right, quote, big number), all 16:9
+- 4 themes (Paper, Signal, Roast, Cobalt), 9 layouts (cover, section, list, cards, image left, image right, full bleed, quote, big number), all 16:9
+- Prompt, then an editable outline, then the deck streams in slide by slide
+- Instant theme swap from a live gallery (`T`, or `1` to `4`) and a shortcut list on `?`
 - Inline editing: click any text. Enter adds a bullet, Backspace on an empty one removes it
 - Reorder by dragging thumbnails, plus add, duplicate and delete
 - Present mode: fullscreen, arrow keys, `N` for notes, `Esc` to exit
@@ -42,6 +44,7 @@ pnpm dev                     # http://localhost:3100
 | `WIREFLOW_API_KEY` | For images | Turns on AI slide images. [Get a key](https://www.wireflow.ai/?utm_source=github&utm_medium=oss&utm_campaign=delta). |
 | `WIREFLOW_IMAGE_MODEL` | No | Any text to image model slug Wireflow lists. Defaults to `flux-schnell`. |
 | `OUTLINE_PROVIDER` / `MEDIA_PROVIDER` | No | Pin a provider by id when more than one is registered. |
+| `DELTA_DEMO` | No | Set to `1` for demo mode: a fixed 8 slide pitch deck and local placeholder images from `public/demo`. No keys, no network. Used for screenshots and recordings. |
 
 Keys stay on the server. The browser only learns whether a feature is on (`GET /api/config`).
 
