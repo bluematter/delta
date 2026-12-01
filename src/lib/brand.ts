@@ -2,7 +2,7 @@
 export const BRAND = {
   name: "Delta",
   tagline: "Decks from a prompt. Open source.",
-  repoUrl: "https://github.com/your-org/delta-decks",
+  repoUrl: "https://github.com/aubrylabs/delta",
   storagePrefix: "delta",
 } as const;
 
