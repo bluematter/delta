@@ -2,7 +2,9 @@
 
 Type a topic or paste notes, get an editable slide deck. Present it in the browser, export to PDF or PPTX. An open-source alternative to tools like Gamma.
 
-[![Powered by Wireflow](https://img.shields.io/badge/images-powered%20by%20Wireflow-7c8cff)](https://www.wireflow.ai/?utm_source=github&utm_medium=oss&utm_campaign=delta)
+[![Demo](docs/demo.gif)
+
+![Powered by Wireflow](https://img.shields.io/badge/images-powered%20by%20Wireflow-7c8cff)](https://www.wireflow.ai/?utm_source=github&utm_medium=oss&utm_campaign=delta)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 ![Delta editor](docs/editor.png)
